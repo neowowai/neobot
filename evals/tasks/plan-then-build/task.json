@@ -1,0 +1,10 @@
+{
+  "prompt": "Add parseDuration(text) to src/duration.js, the inverse of formatDuration: it takes text such as \"1h 30m\", \"45s\" or \"2d 4h 5s\" and returns milliseconds. Units are d, h, m and s, each at most once, largest first, separated by single spaces. Anything else, including an empty string, a repeated or out-of-order unit, or a negative or fractional number, throws a RangeError. Export it, and add tests for it.",
+  "check": "node --test && node .check/plan.mjs",
+  "args": [
+    "--permission-mode",
+    "plan",
+    "--approve-plan",
+    "bypass"
+  ]
+}

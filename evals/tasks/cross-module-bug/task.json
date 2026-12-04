@@ -1,0 +1,4 @@
+{
+  "prompt": "A customer reported that checkout totals are sometimes off by a cent. test/checkout.test.js reproduces it. Find and fix the root cause. Do not change the tests.",
+  "check": "node --test && git diff --quiet -- test"
+}

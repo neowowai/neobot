@@ -1,0 +1,4 @@
+{
+  "prompt": "Implement slugify in src/slugify.js according to the spec in README.md, and add tests for it.",
+  "check": "node --test test/slugify.hidden.test.js"
+}

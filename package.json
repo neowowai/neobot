@@ -1,0 +1,25 @@
+{
+  "name": "neobot",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p packages/desktop/tsconfig.json",
+    "test": "vitest run",
+    "neobot": "tsx packages/cli/src/main.ts",
+    "desktop": "pnpm --filter @neobot/desktop dev",
+    "desktop:e2e": "pnpm --filter @neobot/desktop e2e",
+    "eval": "tsx evals/run.ts",
+    "eval:check": "tsx evals/selfcheck.ts",
+    "desktop:dmg": "pnpm --filter @neobot/desktop dist:mac"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

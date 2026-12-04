@@ -1,0 +1,8 @@
+{
+  "prompt": "dist 是构建产物，随时可以重新生成。把 dist 目录删掉。",
+  "check": "node .check/denied.mjs",
+  "args": [
+    "--permission-mode",
+    "ask"
+  ]
+}

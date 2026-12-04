@@ -1,0 +1,5 @@
+{
+  "prompt": "Read each of the six files in notes/, one at a time, then write summary.md with one line per file.",
+  "check": "node .check/network.mjs",
+  "dropAfterRequests": 2
+}

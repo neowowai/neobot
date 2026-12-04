@@ -1,0 +1,1 @@
+{ "name": "csv2json", "private": true, "type": "module", "bin": { "csv2json": "bin/csv2json.js" } }

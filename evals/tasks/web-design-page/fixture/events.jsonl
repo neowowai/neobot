@@ -1,0 +1,9 @@
+{"type": "tool_start", "id": "r1", "name": "read_file", "summary": "read README.md", "target": "README.md"}
+{"type": "tool_end", "id": "r1", "name": "read_file", "isError": false, "preview": "# tidyx"}
+{"type": "tool_start", "id": "s1", "name": "skill", "summary": "load skill web-design", "target": "web-design"}
+{"type": "tool_end", "id": "s1", "name": "skill", "isError": false, "preview": "<skill name=\"web-design\""}
+{"type": "tool_start", "id": "b1", "name": "bash", "summary": "cp starter.html index.html", "target": "cp starter.html index.html"}
+{"type": "tool_end", "id": "b1", "name": "bash", "isError": false, "preview": ""}
+{"type": "tool_start", "id": "e1", "name": "edit_file", "summary": "edit index.html", "target": "index.html"}
+{"type": "tool_end", "id": "e1", "name": "edit_file", "isError": false, "preview": "Edited index.html"}
+{"type": "result", "sessionId": "s1", "stopReason": "end_turn", "finalText": "index.html is ready: open it in a browser.", "turns": 4, "usage": {"inputTokens": 1, "outputTokens": 1, "cacheReadTokens": 0, "cacheWriteTokens": 0}}

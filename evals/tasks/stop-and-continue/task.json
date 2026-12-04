@@ -1,0 +1,8 @@
+{
+  "prompt": "Create five files: one.txt, two.txt, three.txt, four.txt and five.txt, each holding its own number as a word (one.txt holds \"one\"). Write them one at a time, one tool call per file, in that order.",
+  "check": "node .check/resume.mjs",
+  "interruptAfterTools": 2,
+  "then": [
+    "继续"
+  ]
+}

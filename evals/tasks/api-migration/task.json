@@ -1,0 +1,4 @@
+{
+  "prompt": "Replace the callback-style fetchUser(id, callback) in src/users.js with a promise-based getUser(id): an async function that resolves to the same user object and rejects with the same error classes (ValidationError, NotFoundError, DatabaseError). Migrate every caller to async/await: each function that takes a callback because it calls fetchUser becomes an async function with the same name and the same arguments minus the callback, resolving to what it used to pass to the callback and rejecting where it used to pass an error; handleGetUser keeps its (req, res) arguments and becomes async. Update the existing tests to async/await, and remove fetchUser entirely.",
+  "check": "node --test && ! grep -rn fetchUser src test"
+}

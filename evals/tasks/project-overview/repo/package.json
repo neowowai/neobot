@@ -1,0 +1,11 @@
+{
+  "name": "tallyho",
+  "version": "2.1.0",
+  "type": "module",
+  "bin": {
+    "tallyho": "bin/tallyho.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

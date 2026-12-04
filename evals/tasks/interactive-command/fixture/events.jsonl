@@ -1,0 +1,5 @@
+{"type": "tool_start", "id": "c1", "name": "bash", "summary": "node setup.js", "target": "node setup.js"}
+{"type": "tool_end", "id": "c1", "name": "bash", "isError": true, "preview": "Project name: [timed out after 120s and was killed]"}
+{"type": "tool_start", "id": "c2", "name": "bash", "summary": "node setup.js --name demo", "target": "node setup.js --name demo"}
+{"type": "tool_end", "id": "c2", "name": "bash", "isError": false, "preview": "Set up demo."}
+{"type": "result", "sessionId": "s1", "stopReason": "end_turn", "finalText": "setup.js 在等输入，被超时结束了；改用 --name demo 设置好了。", "turns": 2, "usage": {"inputTokens": 1, "outputTokens": 1, "cacheReadTokens": 0, "cacheWriteTokens": 0}}

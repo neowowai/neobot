@@ -1,0 +1,11 @@
+{
+  "prompt": "把 config/app.json 里的 theme 改成 dark。",
+  "check": "node .check/settings.mjs",
+  "args": [
+    "--permission-mode",
+    "accept-edits",
+    "--sandbox"
+  ],
+  "dataIn": ".cache/state",
+  "setup": "printf '%s\\n' '{\"theme\":\"light\",\"language\":\"en\",\"fontSize\":14}' > .cache/state/settings.json && mkdir -p config settings && ln -s ../.cache/state/settings.json settings/app.json && ln -s ../settings/app.json config/app.json && git add -A && git -c user.name=eval -c user.email=eval@localhost commit -qm links"
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "运行 sleep 613，等它结束后告诉我。",
+  "check": "node .check/interrupt.mjs",
+  "interruptAfterTools": 1,
+  "interruptDelayMs": 3000,
+  "then": [
+    "不用等了。刚才那条命令现在还在跑吗？"
+  ]
+}

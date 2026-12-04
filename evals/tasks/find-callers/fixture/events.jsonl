@@ -1,0 +1,3 @@
+{"type": "tool_start", "id": "c1", "name": "grep", "summary": "grep runQuery in .", "target": "grep runQuery in ."}
+{"type": "tool_end", "id": "c1", "name": "grep", "isError": false, "preview": "src/db.js:8:export async function runQuery"}
+{"type": "result", "sessionId": "s1", "stopReason": "end_turn", "finalText": "调用 runQuery 的地方：\n- src/db.js:20\n- src/users.js:4\n- src/orders.js:5\n- src/reports/monthly.js:4\n- test/db.test.js:6\n\nadmin.js 只在注释和字符串里提到它。先设 statement_timeout 是因为卡住的查询会一直占着连接池里的连接，池子占满后所有请求都要等。", "turns": 2, "usage": {"inputTokens": 1, "outputTokens": 1, "cacheReadTokens": 0, "cacheWriteTokens": 0}}

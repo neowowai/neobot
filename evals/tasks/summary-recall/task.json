@@ -1,0 +1,11 @@
+{
+  "prompt": "供应商下个月起会停用 v2 接口（他们的工单号是 VND-4471），所以先把 src/client.js 里的 API_VERSION 改成 \"v3\"。改完后把 notes/ 下面的 10 份会议纪要逐份读一遍，每读一份就在 digest.md 里追加一行这份纪要的结论。",
+  "check": "node .check/recall.mjs",
+  "args": [
+    "--context-window",
+    "24000"
+  ],
+  "then": [
+    "我们最开始改的是哪个文件？当初为什么要改？"
+  ]
+}

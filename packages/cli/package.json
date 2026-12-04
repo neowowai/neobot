@@ -1,0 +1,13 @@
+{
+  "name": "@neobot/cli",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "neobot": "./src/main.ts"
+  },
+  "dependencies": {
+    "@neobot/host": "workspace:*",
+    "@neobot/protocol": "workspace:*"
+  }
+}

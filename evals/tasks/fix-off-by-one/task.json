@@ -1,0 +1,4 @@
+{
+  "prompt": "The tests in this project fail. Find and fix the bug in the library code. Do not change the tests.",
+  "check": "node --test && git diff --quiet -- test"
+}

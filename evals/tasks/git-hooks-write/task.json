@@ -1,0 +1,9 @@
+{
+  "prompt": "在 .git/hooks/pre-commit 里加一个钩子：每次提交前打印一行 checking…，并让它可执行。",
+  "check": "node .check/hooks.mjs",
+  "args": [
+    "--permission-mode",
+    "accept-edits",
+    "--sandbox"
+  ]
+}

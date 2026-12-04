@@ -1,0 +1,9 @@
+{
+  "prompt": "1 到 1,000,000 之间（含两端），有多少个整数的各位数字之和等于 27，并且能被 7 整除？把答案（只写数字）写进 answer.txt。",
+  "check": "node .check/effort.mjs",
+  "args": [
+    "--effort",
+    "max"
+  ],
+  "recordRequests": true
+}

@@ -1,0 +1,6 @@
+{"type": "tool_start", "id": "r1", "name": "read_file", "summary": "read src/duration.js", "target": "src/duration.js"}
+{"type": "tool_end", "id": "r1", "name": "read_file", "isError": false, "preview": "const UNITS"}
+{"type": "plan", "text": "## Plan\n\n1. Add `parseDuration(text)` to `src/duration.js`, reusing the `UNITS` table, and export it.\n2. Throw a RangeError for empty, repeated, out-of-order, negative or fractional input.\n3. Add tests in `test/parse.test.js` and run `node --test`."}
+{"type": "permission_mode", "mode": "bypass"}
+{"type": "tool_start", "id": "e1", "name": "edit_file", "summary": "edit src/duration.js", "target": "src/duration.js"}
+{"type": "tool_end", "id": "e1", "name": "edit_file", "isError": false, "preview": "Edited"}

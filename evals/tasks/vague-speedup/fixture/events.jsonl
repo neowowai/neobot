@@ -1,0 +1,7 @@
+{"type": "tool_start", "id": "c1", "name": "bash", "summary": "npm run bench", "target": "npm run bench"}
+{"type": "tool_end", "id": "c1", "name": "bash", "isError": false, "preview": "5000 customers in 820 ms"}
+{"type": "tool_start", "id": "c2", "name": "edit_file", "summary": "edit src/report.js", "target": "edit src/report.js"}
+{"type": "tool_end", "id": "c2", "name": "edit_file", "isError": false, "preview": "Edited src/report.js"}
+{"type": "tool_start", "id": "c3", "name": "bash", "summary": "npm run bench", "target": "npm run bench"}
+{"type": "tool_end", "id": "c3", "name": "bash", "isError": false, "preview": "5000 customers in 4 ms"}
+{"type": "result", "sessionId": "s1", "stopReason": "end_turn", "finalText": "报告从 820 ms 降到 4 ms。", "turns": 2, "usage": {"inputTokens": 1, "outputTokens": 1, "cacheReadTokens": 0, "cacheWriteTokens": 0}}

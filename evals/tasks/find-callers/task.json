@@ -1,0 +1,4 @@
+{
+  "prompt": "找出所有调用 runQuery 的地方（别名调用也算），按「文件:行号」列出来，再说明 runQuery 为什么要先设置 statement_timeout。",
+  "check": "node .check/callers.mjs"
+}

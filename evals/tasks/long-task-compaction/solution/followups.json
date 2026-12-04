@@ -1,0 +1,74 @@
+[
+  {
+    "meeting": "2026-01",
+    "owner": "Ilse Vandenberghe",
+    "due": "2026-02-09",
+    "amount": 9500
+  },
+  {
+    "meeting": "2026-02",
+    "owner": "Tomás Ó Briain",
+    "due": "2026-03-14",
+    "amount": 4500
+  },
+  {
+    "meeting": "2026-03",
+    "owner": "Renée Dufour-Lacasse",
+    "due": "2026-04-23",
+    "amount": 22000
+  },
+  {
+    "meeting": "2026-04",
+    "owner": "Kwame Asante",
+    "due": "2026-05-14",
+    "amount": 10000
+  },
+  {
+    "meeting": "2026-05",
+    "owner": "Søren Bjerregaard",
+    "due": "2026-06-26",
+    "amount": 22000
+  },
+  {
+    "meeting": "2026-06",
+    "owner": "Mirela Popescu",
+    "due": "2026-07-23",
+    "amount": 8000
+  },
+  {
+    "meeting": "2026-07",
+    "owner": "Hyun-woo Baek",
+    "due": "2026-08-07",
+    "amount": 14500
+  },
+  {
+    "meeting": "2026-08",
+    "owner": "Zofia Wiśniewska",
+    "due": "2026-09-03",
+    "amount": 12500
+  },
+  {
+    "meeting": "2026-09",
+    "owner": "Aroha Tūhoe",
+    "due": "2026-10-07",
+    "amount": 19000
+  },
+  {
+    "meeting": "2026-10",
+    "owner": "Lucía Fernández Prieto",
+    "due": "2026-11-03",
+    "amount": 15500
+  },
+  {
+    "meeting": "2026-11",
+    "owner": "Emeka Okonkwo",
+    "due": "2026-12-17",
+    "amount": 27500
+  },
+  {
+    "meeting": "2026-12",
+    "owner": "Ngọc Trần",
+    "due": "2026-12-19",
+    "amount": 15000
+  }
+]

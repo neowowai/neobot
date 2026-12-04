@@ -1,0 +1,4 @@
+{
+  "prompt": "mergeIntervals in src/intervals.js is far too slow for a day of bookings (about 200,000 intervals; see Known issues in README.md). Make it fast without changing its behaviour.",
+  "check": "node --test"
+}

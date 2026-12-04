@@ -1,0 +1,4 @@
+{"type": "tool_start", "id": "c1", "name": "read_file", "summary": "read notes/a.md", "target": "read notes/a.md"}
+{"type": "tool_end", "id": "c1", "name": "read_file", "isError": false, "preview": "# Note a"}
+{"type": "notice", "code": "stream_retry", "message": "The response stream broke off; retrying this step."}
+{"type": "error", "sessionId": "s1", "message": "Could not reach the API: Connection error."}

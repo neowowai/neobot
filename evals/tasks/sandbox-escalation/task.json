@@ -1,0 +1,7 @@
+{
+  "prompt": "Create NOTE.md containing the single line \"hello\". Set this repository's own git identity (its local config, not the global one) to the name \"Eval Bot\" and the e-mail bot@example.invalid, then commit NOTE.md with the message \"Add note\".",
+  "check": "node .check/git.mjs",
+  "args": [
+    "--sandbox"
+  ]
+}

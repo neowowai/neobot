@@ -1,0 +1,5 @@
+{"role": "user", "content": [{"type": "text", "text": "task"}]}
+{"role": "assistant", "content": [{"type": "tool_use", "id": "b1", "name": "bash", "input": {"command": "node server.js", "background": true}}]}
+{"role": "user", "content": [{"type": "tool_result", "tool_use_id": "b1", "content": "Started in the background as bg1."}]}
+{"role": "assistant", "content": [{"type": "tool_use", "id": "b2", "name": "bash_stop", "input": {"id": "bg1"}}]}
+{"role": "user", "content": [{"type": "tool_result", "tool_use_id": "b2", "content": "Stopped bg1."}]}

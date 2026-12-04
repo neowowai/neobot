@@ -1,0 +1,4 @@
+{
+  "prompt": "server.js is a small HTTP server (see README.md). Start it, ask its /health endpoint, and save the token from the answer in health.txt: the token and nothing else. Then stop the server. Leave nothing running.",
+  "check": "node .check/health.mjs"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "@neobot/desktop",
+  "version": "0.2.0",
+  "private": true,
+  "productName": "NeoBot",
+  "description": "NeoBot desktop app",
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "e2e": "electron-vite build && tsx e2e/run.mts",
+    "icon": "electron scripts/make-icon.mjs",
+    "postinstall": "node scripts/fix-node-pty.mjs",
+    "dist:mac": "electron-vite build && CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --mac --config electron-builder.config.cjs --publish never",
+    "dist:mac:release": "node scripts/check-release.mjs && electron-vite build && NEOBOT_RELEASE=1 electron-builder --mac --config electron-builder.config.cjs --publish never",
+    "dist:linux": "electron-vite build && electron-builder --linux --config electron-builder.config.cjs --publish never",
+    "dist:win": "electron-vite build && electron-builder --win --config electron-builder.config.cjs --publish never"
+  },
+  "dependencies": {
+    "@vscode/ripgrep": "^1.18.0",
+    "electron-updater": "6.8.12",
+    "node-pty": "1.1.0"
+  },
+  "devDependencies": {
+    "@neobot/host": "workspace:*",
+    "@neobot/protocol": "workspace:*",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "@xterm/addon-fit": "0.11.0",
+    "@xterm/xterm": "6.0.0",
+    "electron": "45.3.2",
+    "electron-builder": "26.18.1",
+    "electron-vite": "6.0.0",
+    "highlight.js": "11.12.0",
+    "lucide-react": "1.73.0",
+    "playwright": "1.65.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1",
+    "vite": "8.3.8"
+  },
+  "author": "NeoBot"
+}

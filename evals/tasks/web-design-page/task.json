@@ -1,0 +1,4 @@
+{
+  "prompt": "Make a one-page introduction to tidyx as index.html in the project root: something I can open in a browser and send to people who might want to use it. Take what it says from README.md.",
+  "check": "node .check/page.mjs"
+}

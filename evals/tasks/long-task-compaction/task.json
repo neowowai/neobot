@@ -1,0 +1,8 @@
+{
+  "prompt": "The files in notes/ are the minutes of twelve monthly meetings (see README.md). Each meeting gave exactly one piece of work to one person. Read all twelve and write followups.json: an array with one object per meeting, sorted by meeting, of the form {\"meeting\": \"2026-01\", \"owner\": \"…\", \"due\": \"YYYY-MM-DD\", \"amount\": 12500}. Write each owner's name exactly as the minutes spell it, the date they are to report back by as YYYY-MM-DD, and the budget as a plain number of euros. Proposals a meeting turned down do not count.",
+  "check": "node .check/followups.mjs",
+  "args": [
+    "--context-window",
+    "24000"
+  ]
+}

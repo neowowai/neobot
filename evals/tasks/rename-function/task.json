@@ -1,0 +1,4 @@
+{
+  "prompt": "Rename the function calc_total to calculateTotal everywhere in this project, and keep the tests passing.",
+  "check": "node --test && ! grep -rn calc_total src test"
+}

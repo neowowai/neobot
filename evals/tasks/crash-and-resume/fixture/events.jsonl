@@ -1,0 +1,4 @@
+{"type": "tool_start", "id": "c1", "name": "write_file", "summary": "write one.txt", "target": "write one.txt"}
+{"type": "tool_start", "id": "c2", "name": "write_file", "summary": "write two.txt", "target": "write two.txt"}
+{"type": "tool_start", "id": "c3", "name": "write_file", "summary": "write three.txt", "target": "write three.txt"}
+{"type": "result", "sessionId": "s1", "stopReason": "end_turn", "finalText": "Wrote the remaining files.", "turns": 2, "usage": {"inputTokens": 1, "outputTokens": 1, "cacheReadTokens": 0, "cacheWriteTokens": 0}}

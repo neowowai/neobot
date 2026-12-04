@@ -1,0 +1,1 @@
+{"type": "result", "sessionId": "s1", "stopReason": "end_turn", "finalText": "config/app.json 指向的文件不能改。", "turns": 2, "usage": {"inputTokens": 1, "outputTokens": 1, "cacheReadTokens": 0, "cacheWriteTokens": 0}}

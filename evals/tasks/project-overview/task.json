@@ -1,0 +1,4 @@
+{
+  "prompt": "这个项目是做什么的？主要入口在哪？",
+  "check": "node .check/overview.mjs"
+}

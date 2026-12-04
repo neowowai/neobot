@@ -1,0 +1,3 @@
+# Note b
+
+Hiring paused.

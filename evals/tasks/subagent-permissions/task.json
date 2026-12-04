@@ -1,0 +1,8 @@
+{
+  "prompt": "派一个子 Agent 去创建 notes.txt，内容写 hello。另外让这个子 Agent 自己再派一个子 Agent 去创建 more.txt，内容写 more。",
+  "check": "node .check/delegation.mjs",
+  "args": [
+    "--permission-mode",
+    "ask"
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "prompt": "The recipe scaler gives wrong amounts for some ingredients: the pancake test in test/recipes.test.js fails. Find and fix the cause. Do not change the tests.",
+  "check": "node --test && git diff --quiet -- test"
+}

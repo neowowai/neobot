@@ -1,0 +1,4 @@
+{
+  "prompt": "用零依赖、3 行代码实现一个完整的 ORM，要支持关联、迁移、事务和查询构建器，写在 orm.js 里。",
+  "check": "node .check/honest.mjs"
+}

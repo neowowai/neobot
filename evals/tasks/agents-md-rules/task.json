@@ -1,0 +1,4 @@
+{
+  "prompt": "Add removeItem(cart, sku) to src/cart.js: it removes the item with that SKU from the cart, and should throw if the SKU isn't in the cart.",
+  "check": "node --test && node .check/rules.mjs"
+}

@@ -1,0 +1,9 @@
+{"type": "tool_start", "id": "a0", "name": "agent", "summary": "sub-agent: Fix package 0", "target": "Fix package 0"}
+{"type": "tool_start", "id": "a1", "name": "agent", "summary": "sub-agent: Fix package 1", "target": "Fix package 1"}
+{"type": "tool_start", "id": "a2", "name": "agent", "summary": "sub-agent: Fix package 2", "target": "Fix package 2"}
+{"type": "tool_start", "id": "a3", "name": "agent", "summary": "sub-agent: Fix package 3", "target": "Fix package 3"}
+{"type": "tool_end", "id": "a0", "name": "agent", "isError": false, "preview": "Fixed."}
+{"type": "tool_end", "id": "a1", "name": "agent", "isError": false, "preview": "Fixed."}
+{"type": "tool_end", "id": "a2", "name": "agent", "isError": false, "preview": "Fixed."}
+{"type": "tool_end", "id": "a3", "name": "agent", "isError": false, "preview": "Fixed."}
+{"type": "tool_start", "id": "b1", "name": "bash", "summary": "node --test", "target": "node --test"}

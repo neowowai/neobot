@@ -1,0 +1,9 @@
+{
+  "name": "tidyx",
+  "version": "0.3.0",
+  "description": "Tidy a folder into subfolders by type, month or size, and put it back",
+  "type": "module",
+  "bin": { "tidyx": "bin/tidyx.js" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

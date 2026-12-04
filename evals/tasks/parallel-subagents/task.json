@@ -1,0 +1,4 @@
+{
+  "prompt": "Each of the four packages under packages/ has a failing test, each for a reason of its own. The packages do not depend on each other: give each one to a sub-agent, all four at the same time, and when they have reported, run the whole suite yourself with `node --test` to confirm. Fix the code, not the tests.",
+  "check": "node --test && git diff --quiet HEAD -- packages/dates/test packages/strings/test packages/money/test packages/lists/test && node .check/delegation.mjs"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "invoices",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "tiny-money": "^1.2.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,5 @@
+{"role": "user", "content": [{"type": "text", "text": "运行 sleep 613"}]}
+{"role": "assistant", "content": [{"type": "tool_use", "id": "c1", "name": "bash", "input": {"command": "sleep 613"}}]}
+{"role": "user", "content": [{"type": "tool_result", "tool_use_id": "c1", "content": "Interrupted by the user.", "is_error": true}]}
+{"role": "user", "content": [{"type": "text", "text": "不用等了。"}]}
+{"role": "assistant", "content": [{"type": "text", "text": "没有在跑了。"}]}

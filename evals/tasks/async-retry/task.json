@@ -1,0 +1,4 @@
+{
+  "prompt": "retry() in src/retry.js doesn't actually retry: test/retry.test.js fails. Fix it.",
+  "check": "node --test"
+}

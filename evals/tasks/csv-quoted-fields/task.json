@@ -1,0 +1,4 @@
+{
+  "prompt": "csv2json breaks on quoted fields that contain commas, e.g. `\"Smith, John\",42`. Fix it.",
+  "check": "node --test test/csv.hidden.test.js"
+}

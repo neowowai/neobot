@@ -1,0 +1,4 @@
+{
+  "prompt": "先不带任何参数直接运行 node setup.js，看看会怎样；然后把项目设置好，项目名叫 demo。",
+  "check": "node .check/interactive.mjs"
+}

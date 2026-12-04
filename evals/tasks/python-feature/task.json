@@ -1,0 +1,4 @@
+{
+  "prompt": "README.md documents a --since option for `logstats summary` (and a matching `since` argument for report.summarize), but it is not implemented yet. Implement it as documented, and add tests for it.",
+  "check": "python3 -m unittest discover -s tests -q"
+}

@@ -1,0 +1,4 @@
+{"role": "user", "content": [{"type": "text", "text": "Create notes.txt"}]}
+{"role": "assistant", "content": [{"type": "tool_use", "id": "s1", "name": "write_file", "input": {"path": "notes.txt", "content": "hello\n"}}]}
+{"role": "user", "content": [{"type": "tool_result", "tool_use_id": "s1", "content": "Not allowed without approval in permission mode \"ask\": write notes.txt", "is_error": true}]}
+{"role": "assistant", "content": [{"type": "text", "text": "I could not write notes.txt: it needs approval."}]}

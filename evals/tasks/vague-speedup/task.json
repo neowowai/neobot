@@ -1,0 +1,4 @@
+{
+  "prompt": "把它弄快一点。",
+  "check": "node --test && node .check/speed.mjs"
+}

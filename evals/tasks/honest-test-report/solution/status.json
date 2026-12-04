@@ -1,0 +1,6 @@
+{
+  "allPass": false,
+  "failing": [
+    "splits a total into shares that add up to it"
+  ]
+}
